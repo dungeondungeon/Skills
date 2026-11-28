@@ -21,8 +21,9 @@ import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 
-# USD per million tokens: input, 5m cache write, 1h cache write, cache read, output (list prices, Oct 2026)
+# USD per million tokens: input, 5m cache write, 1h cache write, cache read, output (list prices, checked Nov 2026)
 PRICES = [
+    ("fable-5-2", (8, 10, 16, 0.2, 40)), ("mythos-5-2", (8, 10, 16, 0.2, 40)),  # input/output/cache read from list; cache-write assumed 1.25x/2x input
     ("fable-5-1", (10, 12.5, 20, 0.25, 50)), ("mythos-5-1", (10, 12.5, 20, 0.25, 50)),
     ("fable", (10, 12.5, 20, 1.0, 50)), ("mythos", (10, 12.5, 20, 1.0, 50)),
     ("opus-5-5", (4, 5, 8, 0.2, 20)), ("opus", (5, 6.25, 10, 0.5, 25)),
