@@ -84,7 +84,7 @@ def check(text, ste=False):
 def main(argv):
     ste = "--ste" in argv
     args = [a for a in argv[1:] if a != "--ste"]
-    if len(args) != 1:
+    if len(args) != 1 or args[0] in ("-h", "--help"):
         print(__doc__)
         return 2
     text = sys.stdin.read() if args[0] == "-" else open(args[0], encoding="utf-8").read()
