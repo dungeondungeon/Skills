@@ -21,6 +21,7 @@ My Claude skills, one folder per skill. Each folder holds a `SKILL.md` (name, on
 | [task-observer](skills/task-observer/SKILL.md) | On demand, scans your local Claude Code transcripts for repeated requests, corrections, commands and file reads, then drafts a skill, rule or script for the best one or two and installs only after you approve. No always-on hook, no tokens between runs. | `observe.py` |
 | [squeeze](skills/squeeze/SKILL.md) | Shrinks big JSON, logs and HTML before Claude reads them (tables, repeat-collapsing, outlines with line numbers), keeping the exact original retrievable by id and line range. Manual, no proxy. | `squeeze.py` |
 | [usage-audit](skills/usage-audit/SKILL.md) | Finds what is using up Claude Code usage limits from your local transcripts (model mix, long sessions, cache misses, subagents, big tool results) and fixes the biggest cause first, with an optional hook that trims build and test output. | `usage_audit.py`, `trim_output.py` |
+| [game-3d-optimisation](skills/game-3d-optimisation/SKILL.md) | Finds and fixes what makes a 3D game slow (big fights that chug, hitches, too many draws, heavy AI or physics): measure first, then proven fixes like shared materials, pools, MultiMesh, warm-up, update-rate LOD, physics tick, engine and simpler colliders. Written from a Godot 4 game. | none |
 
 ### Project skills (`project-skills/<project>/`)
 
